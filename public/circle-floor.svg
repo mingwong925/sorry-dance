@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="deck">
+      <stop stop-color="#9bdbff"/>
+      <stop offset=".55" stop-color="#5369b8"/>
+      <stop offset=".87" stop-color="#382979"/>
+      <stop offset="1" stop-color="#255599"/>
+    </radialGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#2c4b96"/>
+      <stop offset="1" stop-color="#120c33"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="surface"><ellipse cx="400" cy="98" rx="344" ry="72"/></clipPath>
+    <g id="rings" fill="none" stroke="#72f7ff">
+      <ellipse cx="400" cy="98" rx="344" ry="72" stroke-width="3"/>
+    </g>
+    <ellipse id="line" cx="400" cy="98" rx="344" ry="72" fill="none" stroke-width="4.5"/>
+  </defs>
+  <style>
+    .wave {display:none}
+    .wave:target {display:inline}
+    .wave:target ~ #floor {display:none}
+  </style>
+  <g class="wave" id="blue" stroke="#72f7ff">
+    <use href="#line" filter="url(#glow)"/>
+    <use href="#line"/>
+  </g>
+  <g class="wave" id="pink" stroke="#edacff">
+    <use href="#line" filter="url(#glow)"/>
+    <use href="#line"/>
+  </g>
+  <g id="floor">
+  <ellipse cx="400" cy="116" rx="349" ry="76" fill="#100a2f" filter="url(#glow)"/>
+  <ellipse cx="400" cy="110" rx="344" ry="72" fill="url(#rim)" stroke="#9d6aff" stroke-width="2"/>
+  <g clip-path="url(#surface)">
+    <rect width="800" height="200" fill="url(#deck)"/>
+    <path d="M40 44H760M40 66H760M40 94H760M40 130H760M400 25V172M333 25L281 172M266 25L162 172M199 25L43 172M467 25L519 172M534 25L638 172M601 25L757 172" stroke="#cefaff" stroke-opacity=".27"/>
+  </g>
+  <use href="#rings" filter="url(#glow)"/>
+  <use href="#rings"/>
+  <path d="M56 98A344 72 0 0 0 744 98" stroke="#cbffff" stroke-width="4" fill="none"/>
+  </g>
+</svg>

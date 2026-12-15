@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 61">
+  <defs>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#c5e8ff"/><stop offset=".5" stop-color="#4a6589"/><stop offset="1" stop-color="#27365e"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff9b1"/><stop offset=".23" stop-color="#ffe575"/>
+      <stop offset=".84" stop-color="#ffb326"/><stop offset="1" stop-color="#df8222"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="138" height="57" rx="28" fill="#243359" stroke="url(#rim)" stroke-width="4"/>
+  <g fill="url(#gold)" stroke="#fff5a3" stroke-width="1.5">
+    <path d="M30 8H68Q73 8 72 13L65 48Q64 53 60 53H30A22.5 22.5 0 0 1 30 8Z"/>
+    <path d="M82 8H112A22.5 22.5 0 0 1 112 53H76Q71 53 72 48L79 13Q80 8 82 8Z"/>
+  </g>
+  <g fill="#fffcdb" stroke="#995018" stroke-width="2">
+    <path stroke-linejoin="round" d="M23 24H30L40 16V44L30 36H23Z"/>
+    <g fill="none" stroke-linecap="round" stroke-width="5">
+      <path id="waves" d="M46 24Q52 30 46 36M53 20Q63 30 53 40"/>
+      <use href="#waves" stroke="#fffcdb" stroke-width="2"/>
+    </g>
+    <rect x="93" y="18" width="7" height="24" rx="3"/>
+    <rect x="107" y="18" width="7" height="24" rx="3"/>
+  </g>
+</svg>

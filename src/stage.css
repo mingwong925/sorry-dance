@@ -8,8 +8,8 @@
     radial-gradient(ellipse at center,#5300a8,#0c031e 82%);
   padding: 0;
 }
-.pk-root[data-pk-phase="playing"][data-pk-paused="false"] {
-  touch-action:none;
+.pk-root:is([data-pk-phase="playing"], [data-pk-phase="attack"])[data-pk-paused="false"] {
+  touch-action: none;
 }
 .pk-root .pk-cabinet {
   --hud-height:clamp(54px,10dvh,98px);

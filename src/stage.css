@@ -441,6 +441,14 @@
   box-shadow:0 4px 10px #050c2e88,inset 0 1px 6px #a5e9ff40;
 }
 .pk-root .pk-sequence {background:none}
+.pk-root:is([data-pk-phase="attack"], [data-pk-phase="gameover"]) .pk-sequence {
+  opacity:0;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .pk-root[data-pk-phase="attack"] .pk-sequence {
+    transition:opacity 600ms ease-out;
+  }
+}
 .pk-root .pk-timer-track {
   order:1;
   height:10px;

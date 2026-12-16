@@ -456,14 +456,20 @@
   padding:5px 2px;
   gap:clamp(7px,3vw,18px);
 }
-.pk-root .pk-pad[data-pk-pad="up"] {--pk-button-art:url("/glass-pad.svg")}
-.pk-root .pk-pad[data-pk-pad="down"] {--pk-button-art:url("/glass-pad.svg#down")}
-.pk-root .pk-pad[data-pk-pad="right"] {--pk-button-art:url("/glass-pad.svg#right")}
-.pk-root .pk-pad[data-pk-pad="left"] {--pk-button-art:url("/glass-pad.svg#left")}
-.pk-root .pk-pad[data-pk-pad="up"]:not(.is-next) {--pk-button-art:url("/glass-pad.svg#idle-up")}
-.pk-root .pk-pad[data-pk-pad="down"]:not(.is-next) {--pk-button-art:url("/glass-pad.svg#idle-down")}
-.pk-root .pk-pad[data-pk-pad="right"]:not(.is-next) {--pk-button-art:url("/glass-pad.svg#idle-right")}
-.pk-root .pk-pad[data-pk-pad="left"]:not(.is-next) {--pk-button-art:url("/glass-pad.svg#idle-left")}
+.pk-root .pk-pad[data-pk-pad="up"] {--pk-button-art:url("/glass-pad.svg#idle-up");--lit-art:url("/glass-pad.svg")}
+.pk-root .pk-pad[data-pk-pad="down"] {--pk-button-art:url("/glass-pad.svg#idle-down");--lit-art:url("/glass-pad.svg#down")}
+.pk-root .pk-pad[data-pk-pad="right"] {--pk-button-art:url("/glass-pad.svg#idle-right");--lit-art:url("/glass-pad.svg#right")}
+.pk-root .pk-pad[data-pk-pad="left"] {--pk-button-art:url("/glass-pad.svg#idle-left");--lit-art:url("/glass-pad.svg#left")}
+/* Keep the base arrow painted while the next-step highlight changes. */
+.pk-root .pk-pad::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:var(--lit-art) center / contain no-repeat;
+  pointer-events:none;
+  opacity:0;
+}
+.pk-root .pk-pad.is-next::before {opacity:1}
 .pk-root .pk-pad:not(:disabled) {opacity:1}
 .pk-root .pk-pad.is-next:not(:disabled) {
   outline:2px solid #e5edf6;
